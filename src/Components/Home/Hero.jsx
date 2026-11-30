@@ -1,23 +1,18 @@
 import { useEffect, useState } from "react";
 import { FaWhatsapp } from "react-icons/fa";
-import lawyer1 from "../../assets/images/lawyer-1.png"
-import lawyer2 from "../../assets/images/lawyer-2.png"
-import lawyer3 from "../../assets/images/lawyer-3.png"
+import banner1 from "/banner/banner1.jpeg"
+import banner2 from "/banner/banner2.png"
 import { Link } from "react-router-dom";
 
 
 const slides = [
   {
-    image: lawyer1,
-    alt: "G&G Associates",
-  },
-  {
-    image: lawyer2,
+    image: banner2,
     alt: "G&G Associates legal practice",
   },
   {
-    image: lawyer3,
-    alt: "G&G Associates lawyer",
+    image: banner1,
+    alt: "G&G Associates",
   },
 ];
 

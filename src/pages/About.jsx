@@ -1,42 +1,59 @@
 import { Link } from "react-router-dom";
-import lawyerImg from "../assets/images/placeholderlawyer.jpeg"
-import aboutUsImg from "../assets/images/aboutus.jpg"
+import lawyerImg from "/placeholderlawyer.jpeg"
+
+const lawyer2 = "/lawyers/lawyer1.jpeg";
+const lawyer4 = "/lawyers/lawyer2.jpeg";
+const lawyer1 = "/lawyers/lawyer3.jpeg";
+const lawyer3 = "/lawyers/lawyer4.jpeg";
+
+const aboutUsImg = "/aboutus.jpg"
 
 
-const lawyers = [
+const lawyers = [  
   {
-    name: "Adv. [Lawyer Name]",
-    designation: "Advocate", 
-    experience: "[X]+ Years",
-    image: lawyerImg,
+    name: "Adv. Gauri Kaushik",
+    designation: "Founder of G&G ", 
+    experience: "3+ Years",
+    image: lawyer1,
     description:
-      "A practicing advocate with experience in litigation, legal consultation and client representation.",
+      "Advocate Gauri Kaushik is a practicing Advocate before the Hon’ble Supreme Court of India, with professional experience in handling a diverse range of civil and criminal matters, including service-related disputes before the Supreme Court. She is also a distinguished member of the International Jurist Council and has authored two books, reflecting her academic contribution and interest in the legal field. Over the years, she has gained valuable litigation experience before various High Courts and District Courts. Currently, her practice is primarily focused on matters before the Hon’ble Supreme Court of India, where she continues to pursue her commitment to effective legal representation and advocacy.",
     practiceAreas: [
-      "Civil Litigation",
-      "Criminal Law",
-      "Legal Consultation",
+      "Legal Practitioner","Criminal", "Civil", "NDPS", "Service", "Matrimonial", "Litigation"
     ],
   },
   {
-    name: "Adv. [Lawyer Name]",
-    designation: "Advocate",
-    experience: "[X]+ Years",
-    image: lawyerImg,
+    name: "Adv. Gaurav Mathur",
+    designation: "Co-Founder of G&G",
+    experience: "2+ Years",
+    image: lawyer2,
     description:
-      "A practicing advocate focused on providing considered legal advice and professional representation.",
+      "Advocate Gaurav Mathur is the Co-Founder of GNG and has established a strong legal practice, particularly in civil litigation. He handles a wide range of legal matters before the Hon’ble Delhi High Court and various High Courts across India. Over the years, he has developed a pan-India litigation practice, representing clients in matters before High Courts throughout the country. Alongside his litigation practice, he is also an accomplished legal researcher and author, having co-authored several publications and authored numerous research papers published in reputed legal journals.",
     practiceAreas: [
-      "Civil Litigation",
+      "Civil Matters",
       "Property Matters",
       "Legal Consultation",
     ],
   },
   {
-    name: "Adv. [Lawyer Name]",
-    designation: "Advocate",
-    experience: "[X]+ Years",
-    image: lawyerImg,
+    name: "Adv. Arjun Kaushik",
+    designation: "Legal Researcher",
+    experience: "2+ Years",
+    image: lawyer4,
     description:
-      "A legal professional committed to understanding each matter carefully and providing practical representation.",
+      "Arjun Kaushik is associated with G&G Associates as a Legal Research & Analysis Associate and has been an integral part of the firm since its inception. He is responsible for handling extensive legal research, case analysis, drafting assistance, and preparation of legal opinions across various areas of law. His strong research skills, analytical approach, and consistent contribution to the firm's legal work make him an important part of the team.",
+    practiceAreas: [
+      "Legal Research & Analysis",
+      "Case Law Analysis",
+      "Legal Drafting & Documentation"
+    ],
+  },
+  {
+    name: "Adv. Varsha Kaushik",
+    designation: "Legal Researcher",
+    experience: "[X]+ Years",
+    image: lawyer3,
+    description:
+      "Varsha Kaushik is an integral part of GNG Associates, serving as a Legal Consultant. She plays a key role in client management, legal consultation, and coordination, while also contributing extensively to legal drafting and documentation. With sound knowledge of legal procedures and drafting, she ensures effective client communication and professional legal assistance. Her dedication and contribution make her an important pillar of the firm.",
     practiceAreas: [
       "Criminal Law",
       "Family Matters",
@@ -323,9 +340,7 @@ function About() {
               </h2>
 
               <p className="mt-6 max-w-sm text-sm leading-7 text-[var(--color-navy)]/55">
-                Our team provides legal assistance across a range of practice
-                areas, with an approach focused on understanding each matter
-                and providing clear, considered legal guidance.
+              The firm handles a comprehensive range of civil and criminal matters, including civil disputes, family and matrimonial matters, service-related matters, and D.P.S. matters. Its practice also encompasses criminal litigation, bail applications, anticipatory and regular bail, quashing petitions, and other related proceedings before various courts and High Courts. The firm is committed to providing effective legal representation, strategic case management, and comprehensive legal solutions across diverse areas of law.
               </p>
             </div>
 

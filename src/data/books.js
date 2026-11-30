@@ -1,23 +1,25 @@
-import coverImage from "../assets/images/bookcover.png"
+const Book1Cover = "/books/Book1.jpg"
+const Book2Cover = "/books/Book2.jpg"
+
 export const books = [
     {
       id: 1,
-      title: "The Practice of Law",
-      author: "Adv. [Lawyer Name]",
+      title: "DEMOCRACY ON PAPER",
+      author: "Adv. Gauri Kaushik ",
       description:
-        "A thoughtful exploration of legal practice, professional responsibility and the pursuit of justice.",
-      year: "2025",
-      cover: coverImage,
-      purchaseLink: "#",
+        "What if the democracy you believe in is not the democracy that actually exists?",
+      year: "2026",
+      cover: Book1Cover,
+      purchaseLink: "https://amzn.in/d/0dOF9JbR", 
     },
     {
       id: 2,
-      title: "Law & Society",
-      author: "Adv. [Lawyer Name]",
+      title: "Secret of Universe",
+      author: "Adv. Gauri Kaushik",
       description:
-        "Perspectives on law, society and the changing relationship between citizens and institutions.",
-      year: "2024",
-      cover: coverImage,
-      purchaseLink: "#",
+        `"SECRET OF UNIVERSE" is fiction story. In this book author talking about secret of universe.where author have written about existence of higher force and natural power in universe author trying to identify the existence of aliens in her book and also described great challenges that humans are going to face in future.`,
+      year: "2026",
+      cover: Book2Cover,
+      purchaseLink: "https://amzn.in/d/00UjG4Of",
     },
   ];

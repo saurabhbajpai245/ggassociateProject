@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import aboutLawyerImage from "../../assets/images/about-lawyer.png"
-import aboutOfficeImage from "../../assets/images/about-office.png"
+const aboutLawyerImage = "/banner/banner1.jpeg"
+const aboutOfficeImage = "/about-office.png"
 
 
 const stats = [

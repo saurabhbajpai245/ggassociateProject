@@ -36,9 +36,9 @@ function Footer() {
             </h3>
 
             <div className="mt-5 space-y-3 text-sm text-[var(--color-ivory)]/70">
-              <p>Email: contact@example.com</p>
-              <p>Phone: +91 XXXXX XXXXX</p>
-              <p>Location: New Delhi, India</p>
+              <p>Email: advgaurisupremecourt@gmail.com</p>
+              <p>Phone: +91 86303 39551</p>
+              <p>Location: Supreme Court, New Delhi, India</p>
             </div>
           </div>
         </div>

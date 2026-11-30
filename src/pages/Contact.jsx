@@ -1,25 +1,25 @@
 
 import { FaEnvelope, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
 import { Link } from "react-router-dom";
-import aboutUsImg from "../assets/images/contactus.png";
+const aboutUsImg = "/contactus.jpg";
 
 const contactDetails = [
   {
     icon: FaPhone,
     label: "Phone",
-    value: "+91 XXXXX XXXXX",
-    href: "tel:+91XXXXXXXXXX",
+    value: "+91 86303 39551",
+    href: "tel:+918630339551", 
   },
   {
     icon: FaEnvelope,
     label: "Email",
-    value: "contact@ggassociates.in",
-    href: "mailto:contact@ggassociates.in",
+    value: "advgaurisupremecourt@gmail.com",
+    href: "mailto:advgaurisupremecourt@gmail.com ",
   },
   {
     icon: FaMapMarkerAlt,
     label: "Office",
-    value: "New Delhi, India",
+    value: "Supreme Court, New Delhi, India",
   },
 ];
 
