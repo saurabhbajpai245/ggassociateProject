@@ -94,8 +94,100 @@ function Hero() {
             </div>
           </div>
 
-          {/* RIGHT - IMAGE CAROUSEL ONLY */}
-          <div className="relative">
+
+{/* RIGHT - RESPONSIVE IMAGE CAROUSEL */}
+<div className="relative w-full min-w-0">
+
+{/* Decorative gold frame */}
+<div className="absolute -right-2 -top-2 h-full w-full border border-[var(--color-gold)] sm:-right-7 sm:-top-7" />
+
+<div className="relative w-full overflow-hidden bg-[var(--color-navy)]">
+
+  {/* Carousel viewport */}
+  <div className="relative aspect-[3/2] w-full overflow-hidden">
+
+    {/* Slider Track */}
+    <div
+      className="absolute inset-0 flex transition-transform duration-700 ease-in-out"
+      style={{
+        width: `${slides.length * 100}%`,
+        transform: `translate3d(-${activeSlide * (100 / slides.length)}%, 0, 0)`,
+        WebkitTransform: `translate3d(-${activeSlide * (100 / slides.length)}%, 0, 0)`,
+        willChange: "transform",
+      }}
+    >
+      {slides.map((slide, index) => (
+        <div
+          key={slide.image}
+          className="relative h-full flex-shrink-0"
+          style={{ width: `${100 / slides.length}%` }}
+        >
+          <img
+            src={slide.image}
+            alt={slide.alt}
+            loading={index === 0 ? "eager" : "lazy"}
+            draggable="false"
+            className="block h-full w-full select-none object-cover object-center"
+          />
+        </div>
+      ))}
+    </div>
+
+    {/* Dark gradient */}
+    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+
+    {/* Controls */}
+    {slides.length > 1 && (
+      <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between sm:bottom-7 sm:left-7 sm:right-7">
+
+        {/* Slide counter */}
+        <div className="text-xs font-medium tracking-[0.2em] text-white">
+          <span className="text-[var(--color-gold-light)]">
+            {String(activeSlide + 1).padStart(2, "0")}
+          </span>
+
+          <span className="mx-2 text-white/50">/</span>
+
+          <span>
+            {String(slides.length).padStart(2, "0")}
+          </span>
+        </div>
+
+        {/* Navigation buttons */}
+        <div className="flex gap-2">
+          <button
+            type="button"
+            onClick={previousSlide}
+            aria-label="Previous image"
+            className="flex h-10 w-10 touch-manipulation items-center justify-center border border-white/50 bg-black/30 text-white backdrop-blur-sm transition active:bg-white active:text-[var(--color-navy)] sm:hover:bg-white sm:hover:text-[var(--color-navy)]"
+          >
+            ←
+          </button>
+
+          <button
+            type="button"
+            onClick={nextSlide}
+            aria-label="Next image"
+            className="flex h-10 w-10 touch-manipulation items-center justify-center border border-white/50 bg-black/30 text-white backdrop-blur-sm transition active:bg-white active:text-[var(--color-navy)] sm:hover:bg-white sm:hover:text-[var(--color-navy)]"
+          >
+            →
+          </button>
+        </div>
+
+      </div>
+    )}
+
+  </div>
+</div>
+
+{/* Gold corner detail */}
+<div className="absolute -bottom-3 -left-3 h-14 w-14 border-b border-l border-[var(--color-gold)]" />
+
+</div>
+
+
+          {/* RIGHT - IMAGE CAROUSEL ONLY not used */}
+          <div className="relative hidden">
             {/* Decorative background */}
             <div className="absolute -right-5 -top-5 h-full w-full border border-[var(--color-gold)] sm:-right-7 sm:-top-7" />
 
