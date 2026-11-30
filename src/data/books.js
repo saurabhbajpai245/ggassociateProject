@@ -7,7 +7,7 @@ export const books = [
       title: "DEMOCRACY ON PAPER",
       author: "Adv. Gauri Kaushik ",
       description:
-        "What if the democracy you believe in is not the democracy that actually exists?",
+        "What if the democracy you believe in is not the democracy that actually exists?For decades, Indian citizens have been taught that democracy means rule by the people, accountability, transparency, and equal participation. But what if the reality is far more complex? ",
       year: "2026",
       cover: Book1Cover,
       purchaseLink: "https://amzn.in/d/0dOF9JbR", 

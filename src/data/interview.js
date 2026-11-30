@@ -9,7 +9,7 @@ export const interviews = [
     {
       id: 1,
       platform: "YouTube",
-      category: "Featured Interview",
+      category: "Podcast",
       title: "India's Justice System EXPOSED? Judges, Police & Your Legal Rights",
       description:
         `Is a Judge Above the Law? | The Truth About India's Justice System | Advocate Gauri. 
@@ -17,39 +17,38 @@ Can a judge stop the Prime Minister's decision? What happens when a judge gives 
       date: "2026",
       thumbnail: thumbnailImage1,
       link: "https://youtu.be/rEPJlvuUw9U?si=mWq99_msRatciV2y",
-    },
+    }, 
     {
       id: 2,
-      platform: "Podcast",
+      platform: "Youtube",
       category: "Podcast",
-      title: "Full Podcast -Empowerment or Exploitation? The Hidden Truth Behind Modern Feminism",
+      title: "Empowerment or Exploitation? The Hidden Truth Behind Modern Feminism",
       description:
         `In this episode of MeruPath, we dive into the uncomfortable truths most people avoid discussing.
-Our guest — a Supreme Court lawyer, member of the International Jurist Council, and author of “The Secret of Universe” — opens up about what really happens when law, gender, and justice collide.`,
+        How some women misuse protective laws, why bail often feels like punishment before conviction, and how the system sometimes fails both truth and equality.`,
       date: "2026",
       thumbnail: thumbnailImage2,
       link: "https://youtu.be/B2XitYFly7Y?si=Kcio91_9CVToFMi2",
     },
     {
       id: 3,
-      platform: "Interview",
-      category: "In Conversation",
-      title: "Perspectives From a Life in Law",
+      platform: "Youtube",
+      category: "Podcast",
+      title: "Can Police Arrest You Without a Warrant? | Every Indian Must Know",
       description:
-        "Reflections on legal practice, professional ethics and the responsibility of a lawyer.",
+        `Most Indians don’t know what the law actually says about police arrest, FIR, constitutional rights, and the rights of an ordinary citizen.
+In this powerful conversation, Supreme Court Advocate Gauri Kaushik explains the law in simple language while Udit Sharma asks the questions every Indian wants answered.`,
       date: "2026",
       thumbnail: thumbnailImage3,
       link: "https://youtu.be/XLF3H29m_nY?si=Rw4xV9JftL8WJkNb",
     },
     {
       id: 4,
-      platform: "Interview",
-      category: "In Conversation",
-      title: "Can Police Arrest You Without a Warrant? | Every Indian Must Know",
+      platform: "Youtube",
+      category: "Podcast",
+      title: "Your Phone Is Spying On You? Myth VS Reality",
       description:
-        `🚨 Can Police Arrest You Without a Warrant? What are your legal rights?
-Most Indians don’t know what the law actually says about police arrest, FIR, constitutional rights, and the rights of an ordinary citizen.
-In this powerful conversation, Supreme Court Advocate Gauri Kaushik explains the law in simple language while Udit Sharma asks the questions every Indian wants answered.`,
+        `In this eye-opening conversation, Advocate Gauri Kaushik explains the legal and practical realities of digital privacy, AI, cybercrime, and the hidden risks of using messaging apps, social media, and AI chatbots.`,
       date: "2026",
       thumbnail: thumbnailImage4,
       link: "https://youtu.be/Q4EhjB4rz1o?si=oW6rv_lvex5SDvOk",
