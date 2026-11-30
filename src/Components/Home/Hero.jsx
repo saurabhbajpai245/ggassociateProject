@@ -1,18 +1,14 @@
 import { useEffect, useState } from "react";
 import { FaWhatsapp } from "react-icons/fa";
 import banner1 from "/banner/banner1.jpeg"
-import banner2 from "/banner/banner2.png"
+// import banner2 from "/banner/banner2.png"
 import { Link } from "react-router-dom";
-
+const carouselImg = "/banner/gg-team-carousel.jpg"
 
 const slides = [
   {
-    image: banner2,
-    alt: "G&G Associates legal practice",
-  },
-  {
-    image: banner1,
-    alt: "G&G Associates",
+    image: carouselImg,
+    alt: "Gaur & Associate",
   },
 ];
 
@@ -104,7 +100,7 @@ function Hero() {
             <div className="absolute -right-5 -top-5 h-full w-full border border-[var(--color-gold)] sm:-right-7 sm:-top-7" />
 
             <div className="relative overflow-hidden bg-[var(--color-navy)]">
-  <div className="relative aspect-[4/4.6] sm:aspect-[4/4.2] lg:h-[560px] xl:h-[620px]">
+  <div className="relative aspect-[3/2] w-full">
     
     {/* Slider Track */}
     <div

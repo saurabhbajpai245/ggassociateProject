@@ -1,19 +1,19 @@
 import { Link } from "react-router-dom";
-const aboutLawyerImage = "/banner/banner1.jpeg"
+const aboutLawyerImage = "/lawyers/lawyer3.jpeg"
 const aboutOfficeImage = "/about-office.png"
 
 
 const stats = [
   {
-    value: "15+",
+    value: "3+",
     label: "Years of Experience",
   },
   {
-    value: "500+",
+    value: "100+",
     label: "Matters Handled",
   },
   {
-    value: "20+",
+    value: "10+",
     label: "Legal Publications",
   },
 ];
@@ -64,7 +64,7 @@ function AboutPreview() {
             {/* Experience badge */}
             <div className="absolute bottom-7 left-5 bg-[var(--color-navy)] px-6 py-5 text-white shadow-xl sm:left-8">
               <span className="block font-[var(--font-heading)] text-3xl text-[var(--color-gold)]">
-                15+
+                3+
               </span>
 
               <span className="mt-1 block text-[10px] uppercase tracking-[0.2em] text-white/60">
@@ -85,10 +85,7 @@ function AboutPreview() {
             </h2>
 
             <p className="mt-8 max-w-2xl text-lg leading-8 text-[var(--color-navy)]/70">
-              G&G Associates represents a commitment to thoughtful legal
-              practice and principled advocacy. Every matter deserves more
-              than an answer — it deserves careful analysis, strategic
-              thinking and dedicated representation.
+            Advocate Gauri Kaushik is the Founder of G&G Associates and a practicing Advocate before the Hon’ble Supreme Court of India. She handles diverse civil and criminal matters, including service disputes, and has litigation experience before various High Courts and District Courts. She is also a member of the International Jurist Council and the author of two books.
             </p>
 
             <p className="mt-5 max-w-2xl text-base leading-8 text-[var(--color-navy)]/55">
